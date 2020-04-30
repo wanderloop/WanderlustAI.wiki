@@ -1,4 +1,4 @@
-We have developed a selenium bot that handles and extracts live location data which people have sent to you/local server .After successful extraction it uploads that data into a database and in a text file.Make sure you have the right webdriver version that fits your local chrome version.
+We have developed a selenium bot(Whatsapp_automation.py) that handles and extracts live location data which people have sent to you/local server .After successful extraction it uploads that data into a database and in a text file.Make sure you have the right webdriver version that fits your local chrome version.
 The chrome webdriver is included in this repo and cloned with it.You have to change it depending on type of machine you are using and chrome version.
 
 if you are using python 3 just simple open the **Whatsapp_automation.py** in idle and press **F5**
