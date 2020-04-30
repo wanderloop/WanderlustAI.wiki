@@ -28,7 +28,8 @@ Below shows a picture how we could deploy the second method (as in in case camer
 ## Verification of our Trained algorithm
 Verification is an important factor in this because we need to be sure that the model and data set we are using are correct.its called the reverse process(We run the prediction algorithm in reverse) below are the steps and code `COOtoMIDpnt.ipynb`
 
-* As the training process was done at my house so we  open google maps and move to the coordinates
+* As the training process was done at my house so we  open google maps and move to the coordinates of my home
+
 
 
 
