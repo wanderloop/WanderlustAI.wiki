@@ -1,5 +1,6 @@
 Welcome to the WanderlustAI wiki!
-Go through these to get to know Wanderlust.
+
+Go through these to get to know **Wanderlust** by **Team W@nderloop**.
 
 * **Getting Started**
 * **Extracting Live Location data using Whatsapp!**
