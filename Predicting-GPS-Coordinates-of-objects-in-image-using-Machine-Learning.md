@@ -34,5 +34,7 @@ Verification is an important factor in this because we need to be sure that the 
 
 Now we use `COOtoMIDpnt.ipynb` to get the Position of the rectangle for the image and run `CO_check.py` 
 This will show the rectangle on the image taken by camera previously.The results are fantastic.
+
+![Rectangle at the right position!](https://github.com/wanderloop/WanderlustAI/blob/master/Screenshot%20from%202020-04-25%2021-35-52.png)
  
  
