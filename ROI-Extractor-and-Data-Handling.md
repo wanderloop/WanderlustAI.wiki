@@ -2,7 +2,7 @@ There is an ROI extractor which extracts the highlighted rectangle area, this is
 
 `picture_extract.py`
 
-Now imagine there are more than 2 persons in the picture.So the Coordinates will get larger also assume that all the people in the camera zone don't have smartphones, Now we need to organize the unidentified coordinates data of these people from the pictures. Here we use unsupervised Machine Learning to group that data as shown
+Now imagine there are more than 2 persons in the picture. So the Coordinates will get larger also assume that all the people in the camera zone don't have smartphones, Now we need to organize the unidentified coordinates data of these people from the pictures. Here we use unsupervised Machine Learning to group that data as shown
 
 `Kmeans.ipynb`
 
