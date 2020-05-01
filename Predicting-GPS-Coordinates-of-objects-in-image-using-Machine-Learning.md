@@ -33,37 +33,39 @@ Verification is an important factor in this because we need to be sure that the 
 ![Taking rough Coordinates in the camera view zone](https://github.com/wanderloop/WanderlustAI/blob/master/Screenshot%20from%202020-04-25%2021-35-31.png)
 
  
- We select random any coordinates of the ground like shown below
+*  We select random any coordinates of the ground like shown below
 
 ![Random1](https://github.com/wanderloop/WanderlustAI/blob/master/1.png)
 
-Copying Coordinates
+* Copying Coordinates
+
 ![Random2](https://github.com/wanderloop/WanderlustAI/blob/master/2.png)
 
-if i view it from my home that is the region where our program should plot the center point of rectangle(in green) of the person standing 
+* if i view it from my home that is the region where our program should plot the center point of rectangle(in green) of the person standing 
 
 ![roi](https://github.com/wanderloop/WanderlustAI/blob/master/3.jpeg)
 
-We use COOtoMIDpnt to find X-MID point and Y-MID Point by running it two different set of iterations
+* We use COOtoMIDpnt to find X-MID point and Y-MID Point by running it two different set of iterations
 
 For X-MID
 
 ![one](https://github.com/wanderloop/WanderlustAI/blob/master/4.png)
 
-For Y-MID
+* For Y-MID
 
 ![two](https://github.com/wanderloop/WanderlustAI/blob/master/5.png)
 
 ![six](https://github.com/wanderloop/WanderlustAI/blob/master/6.png)
 
 
-Now we use `reverse.py` from the repo to find the placement of green pointer by plugging in the MID-X and MID-Y
-and we get
+* Now we use `reverse.py` from the repo to find the placement of green pointer by plugging in the MID-X and MID-Y and we get
+
 ![pluggingin](https://github.com/wanderloop/WanderlustAI/blob/master/8.png)
 
-Upon Running it will show
+* Upon Running it will show
 
 ![result](https://github.com/wanderloop/WanderlustAI/blob/master/9.png)
+
 
 Hence We get awesome result! In the above process we have verified by converting GPS Coordinates in to picture frame coordinates (Center point of the ROI rectangle in green) where the person will stand!.
 
