@@ -1,9 +1,9 @@
-We have used machine Learning algorithms to predict GPS Coordinates of objects in images(Could also be applied to live video streams) but since i had an old PC with no dedicated graphic graphic card i decided to apply it to a set of images.
-In the darknet directory we run the python script coo_extracter.py from the linux terminal(Use terminal here rather than python idle for execution)
+We have used machine learning algorithms to predict GPS Coordinates of objects in images(Could also be applied to live video streams) but since I had an old PC with no dedicated graphic card I decided to apply it to a set of images.
+In the darknet directory we run the python script coo_extracter.py from the Linux terminal(Use terminal here rather than python idle for execution)
 
 `python3 coo_extracter.py`
 
-This will actually use Yolov3 deep learning model to predict objects in the image and then an extractor will use a self-trained ML algorithm to predict the GPS Co-ordinates of the person in the picture (We have limited the algorithm to predict coordinates of Human only and ignore other objects although it could be expanded to other objects )
+This will use Yolov3 deep learning model to predict objects in the image and then an extractor will use a self-trained ML algorithm to predict the GPS Co-ordinates of the person in the picture (We have limited the algorithm to predict coordinates of Human only and ignore other objects although it could be expanded to other objects )
 Upon Running the above GPS Coordinates will be received in the terminal 
 
 ##  Preparation of dataset
