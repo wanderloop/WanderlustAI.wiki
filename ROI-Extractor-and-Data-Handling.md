@@ -11,3 +11,4 @@ All the data extracted by this means will be uploaded to the same database
 
 `sql_database.csv`
 
+The ROI Captured is saved currently as img1.jpg
