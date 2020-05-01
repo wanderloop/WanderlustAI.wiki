@@ -14,7 +14,7 @@ For dataset preparation a positioned camera free from any kind of movement and r
 
 `midpntTOcoo.ipynb`
 
-This was used to train the algorithm ,The trained files named as **dict.pickle** and **dict1** .
+This was used to train the algorithm ,The trained files named as **dict.pickle** and **dict1.pickle** .
 Data was divided into train test and results were quite satisfactory. 
 
 Basic analysis like correlation between quantities has also been found,Click on the link below to view it
