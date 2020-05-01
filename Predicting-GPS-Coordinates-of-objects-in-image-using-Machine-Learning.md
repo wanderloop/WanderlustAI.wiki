@@ -1,9 +1,9 @@
 We have used machine learning algorithms to predict GPS Coordinates of objects in images(Could also be applied to live video streams) but since I had an old PC with no dedicated graphic card I decided to apply it to a set of images.
-In the darknet directory we run the python script coo_extracter.py from the Linux terminal(Use terminal here rather than python idle for execution)
+In the darknet directory we run the python script coo_extracter.py from the Linux terminal (Use terminal here rather than python idle for execution)
 
 `python3 coo_extracter.py`
 
-This will use Yolov3 deep learning model to predict objects in the image and then an extractor will use a self-trained ML algorithm to predict the GPS Co-ordinates of the person in the picture (We have limited the algorithm to predict coordinates of Human only and ignore other objects although it could be expanded to other objects )
+This will use Yolov3 deep learning model to predict objects in the image and then an extractor will use a self-trained ML algorithm to predict the GPS Co-ordinates of the persons in the boxes (We have limited the algorithm to predict coordinates of Human only and ignore other objects although it could be expanded to other objects )
 Upon Running the above GPS Coordinates will be received in the terminal 
 
 ##  Preparation of dataset
@@ -19,10 +19,10 @@ Data was divided into train test and results were quite satisfactory.
 
 Basic analysis like correlation between quantities has also been found,Click on the link below to view it
 
-[Link to Sheet](https://1drv.ms/x/s!AliZeG6Dc5EMrztbLtO5roWbpt5D?e=BI4cUI)
+[Link to Sheet](https://1drv.ms/x/s!AliZeG6Dc5EMrz0Oh7Sczmrcwr6a?e=xCWJGF)
 
 
-The results achieved were quite good ,another way of creating this  data set was to look from approximate Position point in Google maps but that not much an accurate way of doing it but could be utilized if required.I have personally tested it and results were satisfactory -So in short both methods could be deployed depending the situation.This whole process of training and testing could also be termed as calibration.
+The results achieved were quite good ,another way of creating this  data set was to look from approximate Position point in Google maps but that not much an accurate way of doing it but could be utilized if required.I have personally tested it and results were satisfactory-So in short both methods could be deployed depending the situation.This whole process of training and testing could also be termed as calibration.
 Below shows a picture how we could deploy the second method (as in in case camera is fixed at points() and approximate data values could be extracted)
 
 ## Verification of our Trained algorithm
