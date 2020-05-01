@@ -30,7 +30,9 @@ Verification is an important factor in this because we need to be sure that the 
 
 * As the training process was done at my house so we  open google maps and move to the coordinates of my home
 
+![Taking rough Coordinates in the camera view zone](https://github.com/wanderloop/WanderlustAI/blob/master/Screenshot%20from%202020-04-25%2021-35-31.png)
 
-
-
+Now we use `COOtoMIDpnt.ipynb` to get the Position of the rectangle for the image and run `CO_check.py` 
+This will show the rectangle on the image taken by camera previously.The results are fantastic.
+ 
  
