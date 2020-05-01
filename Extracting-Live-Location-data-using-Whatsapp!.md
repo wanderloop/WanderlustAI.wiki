@@ -7,4 +7,10 @@ The process will start ,once the browser is opened you have to scan the QR to ac
 * Make sure that contacts in you front pane **should not** be in any whats-app group with you.
 * You have to make a empty Whatsapp group via your phone and set it to name '**UPPP**' and make sure you are the only person in it.
 
-If all the things go correctly you have now a local Whatsapp based live location extractor that saves live location data of people in a proper format to be analyzed later
+If all the things go correctly you have now a local Whatsapp based live location extractor that saves live location data of people in a proper format to be analyzed later in the database file
+
+`sql_database.csv`
+
+The sql script is also available ,in order to run this you should have sql workbench
+
+`sql_base.sql`
